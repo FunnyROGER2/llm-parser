@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Local LLM Parser</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header>
+        <h1>Парсер через локальную LLM</h1>
+        <a class="link" href="options.html" target="_blank">Настройки</a>
+      </header>
+
+      <label class="field">
+        <span>Образец данных (пример результата)</span>
+        <textarea
+          id="sample"
+          rows="6"
+          placeholder='Пример: [{"title":"...","price":"..."}]'
+        ></textarea>
+      </label>
+
+      <label class="field">
+        <span>Доп. инструкция (необязательно)</span>
+        <textarea
+          id="instruction"
+          rows="3"
+          placeholder="Например: собирай только первые 10 карточек."
+        ></textarea>
+      </label>
+
+      <div class="actions">
+        <button id="run" class="primary">Сгенерировать и выполнить</button>
+        <button id="stop" class="secondary">Остановить</button>
+        <button id="restart" class="secondary">Перезапустить</button>
+        <button id="clear" class="secondary">Очистить</button>
+      </div>
+
+      <div class="status" id="status"></div>
+
+      <label class="field">
+        <span>Скрипт</span>
+        <textarea id="script" rows="8" readonly></textarea>
+      </label>
+
+      <label class="field">
+        <span>Результат</span>
+        <textarea id="result" rows="8" readonly></textarea>
+      </label>
+
+      <section class="history">
+        <div class="history-header">
+          <span>История запусков</span>
+          <button id="clearHistory" class="secondary small">Очистить историю</button>
+        </div>
+        <div id="historyList" class="history-list"></div>
+      </section>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

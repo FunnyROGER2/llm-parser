@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Local LLM Parser",
+  "version": "0.1.0",
+  "description": "Generate and run parsing scripts using a local LLM.",
+  "action": {
+    "default_title": "Local LLM Parser",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["contentScript.js"]
+    }
+  ],
+  "options_page": "options.html"
+}

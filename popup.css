@@ -1,0 +1,144 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 12px;
+  font-family: Arial, sans-serif;
+  background: #0f1115;
+  color: #e6e6e6;
+  width: 360px;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+h1 {
+  font-size: 16px;
+  margin: 0;
+}
+
+.link {
+  color: #9ecbff;
+  text-decoration: none;
+  font-size: 12px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+}
+
+textarea {
+  width: 100%;
+  resize: vertical;
+  border-radius: 6px;
+  border: 1px solid #2a2f3a;
+  padding: 8px;
+  background: #151922;
+  color: #e6e6e6;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 12px;
+}
+
+.primary {
+  border: none;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #397dff;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primary:disabled {
+  background: #2a385a;
+  cursor: not-allowed;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.secondary {
+  border: 1px solid #2a2f3a;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #151922;
+  color: #e6e6e6;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.secondary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.secondary.small {
+  padding: 6px 10px;
+  font-size: 11px;
+  border-radius: 6px;
+}
+
+.status {
+  min-height: 18px;
+  font-size: 12px;
+  color: #9aa3b2;
+}
+
+.history {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.history-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.history-item {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #2a2f3a;
+  background: #141822;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.history-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  color: #9aa3b2;
+  font-size: 11px;
+}
+
+.history-actions {
+  display: flex;
+  gap: 6px;
+}
